@@ -1,0 +1,33 @@
+name: spatialintel
+channels:
+  - conda-forge
+  - pytorch
+  - nvidia
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - ffmpeg
+  - colmap
+  - numpy>=1.24.0,<2.0.0
+  - scipy>=1.11.0
+  - matplotlib>=3.7.0
+  - networkx>=3.1
+  - pillow>=10.0.0
+  - pyyaml>=6.0
+  - tqdm>=4.66.0
+  - requests>=2.31.0
+  - pytest>=8.0.0
+  - pip:
+      - torch>=2.1.0
+      - torchvision>=0.16.0
+      - opencv-python>=4.8.0
+      - scikit-image>=0.21.0
+      - ultralytics>=8.0.0
+      - git+https://github.com/facebookresearch/segment-anything.git
+      - nerfstudio>=1.0.0
+      - open3d>=0.18.0
+      - plotly>=5.18.0
+      - streamlit>=1.30.0
+      - google-generativeai>=0.5.0
+      - openai>=1.12.0
