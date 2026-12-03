@@ -1,0 +1,20 @@
+SPATIALINTEL — Post-Hoc Multi-View Semantic Lifting from Monocular Video for LLM-Queryable 3D Scene Understanding
+
+Upstream Origin:
+  Repository : https://github.com/Nidszxh/SPATIALINTEL
+  License    : Apache License, Version 2.0
+  Authors    : SrimanRakshan (https://github.com/SrimanRakshan)
+               Nidszxh (https://github.com/Nidszxh)
+
+Portfolio Maintenance, Restructuring, and Engineering Improvements:
+  Maintainer : Lalithkishore (https://github.com/kishore2846)
+  Repository : https://github.com/kishore2846/spatialintel-3d-scene-understanding
+  Changes    :
+    - Reorganized repository into domain-specific modules under src/
+    - Reconstructed missing src/utils/ shared utility modules (io_helpers, logger,
+      validators, subprocess_runner, camera_utils, config_loader)
+    - Added SpatialAgent class and top_k formatting to spatial_reasoning/spatial_agent.py
+    - Removed hardcoded API keys, local personal paths, and stale checkpoint timestamps
+    - Preserved genuine upstream evaluation artifacts under evaluation/
+    - Added unit tests, environment specifications, Mermaid architecture diagrams,
+      and technical documentation clearly distinguishing implemented vs. experimental stages.
