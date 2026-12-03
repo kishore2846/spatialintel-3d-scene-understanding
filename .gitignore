@@ -1,0 +1,92 @@
+# Python & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Build / Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing & Linters
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+
+# IDEs & OS Junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Pipeline Runtime Data & Outputs (large datasets, reconstructions, renders)
+data/raw_videos/
+data/scenes/
+outputs/
+
+# Media & Large Binaries
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Model Checkpoints & Weights
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+
+# Scientific / CV Arrays & Databases
+*.npz
+*.npy
+*.bin
+*.db
+
+# 3D Geometry & Mesh Files
+*.ply
+*.obj
+*.mtl
+*.splat
+
+# COLMAP / Nerfstudio Artifacts
+colmap/
+sparse/
+dense/
+nerfstudio/
+
+# Keep tracked documentation, configs, figures, and preserved evaluation JSONs
+!README.md
+!*.md
+!configs/*.yaml
+!assets/**
+!evaluation/**
+
+# Re-ensure bytecode and cache folders are never tracked inside assets/evaluation
+__pycache__/
+*.py[cod]
+*$py.class
